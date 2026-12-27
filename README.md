@@ -2,10 +2,11 @@ America's orange harvest has fallen by four fifths since 1998. For years it grew
 
 ## What stands out
 
-- **America has fallen to eighth.** It harvested 12.4 million tonnes in 1998 and 2.5 million in 2024. It was the biggest grower every year from 1961 to 1978.
+- **America has fallen to eighth.** It harvested 12.4 million tonnes in 1998 and 2.5 million in 2024. Its last three harvests are its smallest since at least 1961. It was the biggest grower every year from 1961 to 1978.
 - **A tiny insect helped to do it.** It spreads citrus greening, a disease that [kills most trees within a few years and has no cure](https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-greening-and-asian-citrus-psyllid).
 - **The trees that are left give less.** An American hectare gave 37 tonnes of oranges in 1998 and 17 in 2024.
 - **Brazil grows almost a quarter of the world's oranges,** six times as many as America.
+- **China grew almost no oranges in 1961.** Now it grows three times as many as America.
 - **Egypt passed America in 2022.** Its harvest has more than doubled since 2000, to about 4.2 million tonnes.
 
 ## Data

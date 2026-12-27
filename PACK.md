@@ -4,7 +4,7 @@ url: https://datahub.io/core/orange-production
 image: chart.png
 alt: Line chart of oranges harvested in the United States, Brazil and Egypt, 1961 to 2024. The United States falls from 12.4 million tonnes in 1998 to 2.5 million in 2024, below Egypt. Source, FAO.
 utm_campaign: orange_production
-factcheck: PENDING
+factcheck: independent agent, 27 December 2026
 ---
 
 # Promotion pack: orange-production
